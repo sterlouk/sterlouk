@@ -4,8 +4,6 @@ Electrical & Computer Engineering student at the **Aristotle University of Thess
 **cybersecurity**. I like taking something that works and making it hard to break — then proving it with tests.
 Currently training in the **Google.org Cyber Route** cybersecurity program.
 
-🔎 Looking for a **cybersecurity internship**.
-
 ## 🔐 Security
 
 - **[passman-security-hardening](https://github.com/sterlouk/passman-security-hardening)** — Exploited and
