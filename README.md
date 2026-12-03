@@ -12,6 +12,9 @@ Currently training in the **Google.org Cyber Route** cybersecurity program.
   tests in CI.
 - **[secure-udp-chat-voip](https://github.com/sterlouk/secure-udp-chat-voip)** — End-to-end encrypted P2P chat
   and VoIP over UDP in pure Java: AES-256-GCM with anti-replay protection.
+- **[mqtt-mosquitto-hardening](https://github.com/sterlouk/mqtt-mosquitto-hardening)** — Hardening an MQTT
+  broker step by step: username/password auth, per-topic ACLs, and TLS 1.3 with a self-made CA, each proven
+  with a captured allow/deny test. Plus a single-point-of-failure and DDoS write-up.
 - **[web-vulnerability-assessment-methodology](https://github.com/sterlouk/web-vulnerability-assessment-methodology)**
   — A full web vulnerability-assessment workflow: recon → scanning → CVE mapping → MITRE ATT&CK → hardening.
 - **[nis2-radiology-security-policies](https://github.com/sterlouk/nis2-radiology-security-policies)** — NIS2
