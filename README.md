@@ -19,6 +19,9 @@ Currently training in the **Google.org Cyber Route** cybersecurity program.
   — A full web vulnerability-assessment workflow: recon → scanning → CVE mapping → MITRE ATT&CK → hardening.
 - **[nis2-radiology-security-policies](https://github.com/sterlouk/nis2-radiology-security-policies)** — NIS2
   compliance: role-based security policies and technical controls for a hospital radiology department.
+- **[nis2-radiology-risk-register](https://github.com/sterlouk/nis2-radiology-risk-register)** — The companion
+  risk register for the same department: 24 assets, 18 risk points and 6 real CVEs, each mapped to a NIS2
+  article, with every diagram flow accounted for.
 - **[cryptography-exercises](https://github.com/sterlouk/cryptography-exercises)** — Vigenère, RSA with
   square-and-multiply, and CBC/CFB error propagation, each implemented and verified in Python.
 - **[sgarden-hackathon](https://github.com/sterlouk/sgarden-hackathon)** — 🥈 2nd place, ISSEL DevSecOps
